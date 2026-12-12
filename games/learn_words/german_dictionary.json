@@ -294,6 +294,18 @@
             "chcieť":"wollen, hat gewollt",
             "vedieť":"wissen, hat gewusst"
         },
+        "Nepravidelné slovesá 158 - pomocné a modálne - infinitív + préteritum + perfektum": {
+        "mať": "haben, hatte, hat gehabt",
+        "byť": "sein, war, ist gewesen",
+        "stať sa (lekárom)": "werden, wurde, ist geworden",
+        "smieť": "dürfen, durfte, hat gedurft",
+        "môcť": "können, konnte, hat gekonnt",
+        "mať rád": "mögen, mochte, hat gemocht",
+        "musieť": "müssen, musste, hat gemusst",
+        "mať (niečo spraviť)": "sollen, sollte, hat gesollt",
+        "chcieť": "wollen, wollte, hat gewollt",
+        "vedieť": "wissen, wusste, hat gewusst"
+        },
         "Slovesá z textu str. 134 + minulý čas":{
             "byť":"sein, war, ist gewesen",
             "cestovať":"reisen, ist gereist",
